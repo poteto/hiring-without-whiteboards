@@ -631,6 +631,7 @@ If you've been through an interview with one of these companies recently, and yo
 
 ## S - U
 
+- [SAF Group](https://safgroup.ca/our-careers) | Calgary, Canada | Up to three short calls discussing the problem for the role, developer experience, and experience orchestrating AI coding agents
 - [SafeButler](https://www.safebutler.com) | San Francisco, CA | Take-home project, then an on-site or remote interview with a review, pair programming, and culture fit discussions
 - [Sahaj Software](https://www.sahaj.ai) | Bangalore, India; Chennai, India; Pune, India; Melbourne, Australia; London, UK; San Jose, CA | Take home code + Pairing + Discussion
 - [Sailing Byte](https://sailingbyte.com) | Rumia, Poland | Technical interview, Take-home Task
