@@ -779,7 +779,7 @@ If you've been through an interview with one of these companies recently, and yo
 - [Verve](https://verve.co/careers) | London, UK | An intentionally short, take home exercise that mirrors real project work and incorporates code review elements
 - [Verve Industrial Protection](https://verveindustrial.com/why-verve/careers) | Madison, WI / Remote | Phone screen, project discussion and tooling experience overview in panel interview with team, practical shared-editor coding problem and relevant architectural challenge in hands-on interview
 - [Vinta Software](https://www.vinta.com.br/careers/) | Recife, Brazil | Culture fit interview, architectural challenge, take home project, and pairing over work sample
-- [Vipps](https://vippsmobilepay.com/careers) | Oslo, Norway; Copenhagen, Denmark; Aarhus, Denmark; Helsinki, Finland | Time-boxed take-home assignment (a small HTTP service with tests, plus a written plan for handling failures in a payment flow), followed by an interview that discusses the solution and real-world failure scenarios
+- [Vipps](https://vippsmobilepay.com/careers) | Oslo, Norway; Copenhagen, Denmark; Aarhus, Denmark; Helsinki, Finland | Take-home assignment, followed by an interview that discusses the solution
 - [virtual7](https://virtual7.de/de/karriere) | Kalrsruhe, Germany | Phone interview and on-site interview based on personal experience.
 - [Virtually Human](https://www.vhslab.com) | Remote | Take home assignment, Short interview around the assignment and past experience.
 - [Visma e-conomic](https://www.e-conomic.dk/om/job) | Copenhagen, Denmark | Take home assignment, assignment presentation and discussion
