@@ -4,3 +4,27 @@ accept = ["200..=299", "403", "429"]
 max_retries = 3
 retry_wait_time = 2
 timeout = 30
+
+# Hosts that no longer serve the link to a non-browser client, or fail their
+# TLS/HTTP2 handshake from the runner. They stay in the list; checking them needs
+# a browser or a manual pass.
+exclude = [
+  '^http://www\.bluesoft\.com\.br/',
+  '^https://careera\.io/',
+  '^https://frontside\.io/',
+  '^https://neurallab\.io/',
+  '^https://softwear\.nl/',
+  '^https://tara\.ai/about/careers',
+  '^https://www\.bitsoflove\.be/careers',
+  '^https://www\.chatgrape\.com/jobs/',
+  '^https://www\.ctic\.us/careers/',
+  '^https://www\.desmart\.com/',
+  '^https://www\.graphistry\.com/',
+  '^https://www\.holobuilder\.com/',
+  '^https://www\.innoplexus\.com/careers',
+  '^https://www\.maxwellhealth\.com/careers',
+  '^https://www\.popstand\.com/',
+  '^https://www\.popularpays\.com/',
+  '^https://www\.rentify\.com/jobs',
+  '^https://www\.unearthlabs\.com/careers',
+]
