@@ -1,0 +1,6 @@
+# Some careers pages answer automated requests with 403 or 429. Accept those
+# bot-blocked statuses and retry transient failures before calling a link dead.
+accept = ["200..=299", "403", "429"]
+max_retries = 3
+retry_wait_time = 2
+timeout = 30
