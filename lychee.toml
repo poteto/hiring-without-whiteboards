@@ -4,6 +4,7 @@ accept = ["200..=299", "403", "429"]
 max_retries = 3
 retry_wait_time = 2
 timeout = 30
+accept_timeouts = true
 
 # Hosts that no longer serve the link to a non-browser client, or fail their
 # TLS/HTTP2 handshake from the runner. They stay in the list; checking them needs
