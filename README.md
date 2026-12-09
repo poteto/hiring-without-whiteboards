@@ -710,7 +710,7 @@ If you've been through an interview with one of these companies recently, and yo
 - [Tandem](https://www.madeintandem.com) | Chicago, IL; San Francisco, CA | Introductory phone screen, take-home project, take-home project phone review, a few hour-long pairing sessions on real projects.
 - [Tanooki Labs](https://tanookilabs.com) | New York, NY | Paid half-day take home project with followup review and discussion
 - [Tara AI](https://tara.ai/about/careers) | San Jose, CA | On-site interview with a deep dive into appropriate technology and our problem space. The same sort of problem solving you would do with peers after a standup
-- [Taskade](https://www.taskade.com/jobs) | San Francisco, CA; Singapore; Remote | Email intro and conversations about your experience and problems similar to our day-to-day stack; roles at taskade.com/jobs
+- [Taskade](https://www.taskade.com/jobs) | San Francisco, CA; Singapore, Singapore; Remote | Email intro and conversations about your experience and problems similar to our day-to-day stack; roles at taskade.com/jobs
 - [Tattoodo](https://www.tattoodo.com) | Copenhagen, Denmark | Takehome exercise
 - [Taxdoo](https://www.taxdoo.com/#/jobs/) | Hamburg, Germany | On-site interview, little takehome exercise, followup review/interview
 - [Teamwork.com](https://www.teamwork.com) | Remote; Cork, Ireland; Belfast, UK; Wilmington, USA | Initial conversation, remote values interview, takehome exercise, followup review/interview
