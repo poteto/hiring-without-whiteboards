@@ -5,6 +5,19 @@ on:
     branches: [main]
   pull_request:
     branches: [main]
+  schedule:
+    - cron: "0 6 * * 1" # Mondays, 06:00 UTC
+  workflow_dispatch:
+
+env:
+  LYCHEE_ARGS: >-
+    --verbose
+    --no-progress
+    --require-https
+    --max-retries 5
+    --retry-wait-time 5
+    --timeout 40
+    --user-agent 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/117.0.0.0 Safari/537.36'
 
 jobs:
   remark:
@@ -19,22 +32,46 @@ jobs:
       - run: yarn install --frozen-lockfile
       - run: yarn test
 
-  links:
+  # Pull requests: check only the links on lines the PR adds or changes, so an
+  # unrelated site being down or blocking the runner does not fail the PR.
+  new-links:
+    if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - name: Collect added lines
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          git diff --unified=0 "$BASE_SHA...HEAD" -- README.md > readme.diff
+          sed -n '/^+++/!s/^+//p' readme.diff > added-lines.md
+          cat added-lines.md
       - uses: lycheeverse/lychee-action@v2
         with:
-          args: >-
-            --verbose
-            --no-progress
-            --require-https
-            --cache
-            --user-agent 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/117.0.0.0 Safari/537.36'
-            'README.md'
-          output: ${{ runner.temp }}/lychee/out.md
+          args: ${{ env.LYCHEE_ARGS }} added-lines.md
           fail: true
-      - uses: actions/cache@v6
+          failIfEmpty: false
+
+  # Weekly, or run by hand: check every link.
+  links:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      # Restored before lychee runs, so a re-run only rechecks what failed.
+      - uses: actions/cache/restore@v6
         with:
           path: .lycheecache
-          key: ${{ runner.os }}-lycheecache
+          key: lychee-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: lychee-
+      - uses: lycheeverse/lychee-action@v2
+        with:
+          args: ${{ env.LYCHEE_ARGS }} --cache --cache-exclude-status '400..=599' README.md
+          fail: true
+      - uses: actions/cache/save@v6
+        if: always()
+        with:
+          path: .lycheecache
+          key: lychee-${{ github.run_id }}-${{ github.run_attempt }}
