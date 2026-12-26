@@ -1,0 +1,56 @@
+# Links that block automated checkers. One anchored regex per URL.
+# Do not add dead or parked sites here.
+
+# Bot challenge (Cloudflare or Vercel challenge headers)
+^https://ats\.rippling\.com/aalyria-careers/jobs$
+^https://careers\.progressive\.com/$
+^https://www\.progressive\.com/careers/how-we-hire/application-next-steps/interviewing/$
+^https://www\.progressive\.com/careers/life/how-to-prepare-for-a-technical-screening/$
+^https://eaze\.com/careers$
+^https://food52\.com/$
+^https://glassdoor\.com/$
+^https://lego\.com/$
+^https://quizlet\.com/careers$
+^https://tgscope\.io/careers$
+^https://www\.artsy\.net/jobs#engineering$
+^https://www\.axios\.com/careers$
+^https://www\.contentful\.com/careers$
+^https://www\.ericsson\.com/$
+^https://www\.newstore\.com/careers/$
+^https://www\.withpersona\.com/about$
+
+# Fails in lychee but returns 200 to curl (some serve a verification page)
+^http://www\.bluesoft\.com\.br/$
+^https://brainstation-23\.com/$
+^https://chesapeaketech\.com/about/careers$
+^https://condenastinternational\.com/$
+^https://kit\.com/careers$
+^https://landing\.jobs/at/landing-jobs$
+^https://lykon\.de/$
+^https://pex\.com/careers/$
+^https://softwear\.nl/$
+^https://www\.cph\.org/$
+^https://www\.desmart\.com/$
+^https://www\.dollarshaveclub\.com/$
+^https://www\.elvie\.com/$
+^https://www\.graphistry\.com/$
+^https://www\.holobuilder\.com/$
+^https://www\.native-instruments\.com/$
+^https://www\.popstand\.com/$
+^https://www\.popularpays\.com/$
+^https://www\.primary\.com/$
+
+# Refused by a firewall; presumed bot blocking, not yet checked in a browser
+^https://allegro\.pl/$
+^https://hellobenefex\.com/about-us/careers$
+^https://league\.com/ca/careers$
+^https://rizk\.com/$
+^https://unbounce\.com/$
+^https://verloop\.io/$
+^https://www\.bigabid\.com/careers$
+^https://www\.broadinstitute\.org/dsp$
+^https://www\.emarsys\.com/$
+^https://www\.equalexperts\.com/$
+^https://www\.mercatus\.com/company/careers$
+^https://www\.metacareers\.com/jobsearch$
+^https://www\.tesco\.com/$
