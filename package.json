@@ -22,7 +22,7 @@
     "remark-lint-alphabetize-lists": "^3.0.0",
     "remark-lint-hiring-without-whiteboards-links": "^0.3.2",
     "remark-lint-no-tabs": "^4.0.1",
-    "remark-lint-no-trailing-spaces": "^4.0.3",
+    "remark-lint-no-trailing-spaces": "^5.0.0",
     "remark-lint-no-url-trailing-slash": "^3.0.1",
     "remark-lint-unordered-list-marker-style": "^4.0.1",
     "remark-preset-lint-recommended": "^7.0.1"
