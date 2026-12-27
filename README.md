@@ -812,5 +812,6 @@ If you've been through an interview with one of these companies recently, and yo
 ## Also see:
 
 - [They Whiteboarded Me!](https://they.whiteboarded.me)
+- [Can you use AI in the interview? The rule of 34 employers](https://interviewwhisperer.app/can-you-use-ai-in-an-interview)
 
 [![Node.js CI](https://github.com/poteto/hiring-without-whiteboards/actions/workflows/node.js.yml/badge.svg)](https://github.com/poteto/hiring-without-whiteboards/actions/workflows/node.js.yml)
