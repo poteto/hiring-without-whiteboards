@@ -422,7 +422,7 @@ If you've been through an interview with one of these companies recently, and yo
 - [Librato](https://www.librato.com/jobs) | San Francisco, CA; Boston, MA; Austin, TX; Vancouver, Canada; Krakow, Poland | Take home coding project, conversational technical interviews on-site
 - [Lightricks](https://www.lightricks.com) | Jerusalem, Israel | Initial interview, Take home project, discussion on-site
 - [Linear](https://linear.app/careers) | San Francisco, CA; Remote | Practical take-home assignment and technical discussion
-- [Linglu Link](https://gist.github.com/fuxiuht/d1f780f47b79dfa7712fb96ae5958445) | Shanghai, China; Remote | Remote within China. Operations candidates walk through a production incident and review a proposed infrastructure change. Backend candidates discuss an API integration they built and how they would design and evaluate an AI agent.
+- [Linglu Link](https://gist.github.com/fuxiuht/d1f780f47b79dfa7712fb96ae5958445) | Shanghai, China; Remote (China) | Remote within China. Operations candidates walk through a production incident and review a proposed infrastructure change. Backend candidates discuss an API integration they built and how they would design and evaluate an AI agent.
 - [LinkAja](https://www.linkaja.id) | Jakarta, Indonesia | Quick introductory chat, followed by take home project for 7 days
 - [LinkResearchTools](https://jobs.linkresearchtools.com/job-offers) | Vienna, Austria | Skype interview, mini take-home exercise, discussion on-site / personal interview
 - [Linx Systems](https://www.linxsystems.com) | Bloomington, IL / Remote | 5-10 minute take home project; followed by a non-technical interview; finish up with a second take home project or paired with a developer for a 30-60 minute session.
